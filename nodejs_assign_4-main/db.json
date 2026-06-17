@@ -1,0 +1,13 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "varun",
+      "age": "20",
+      "mobile": "7569545826",
+      "city": "hyderabad",
+      "department": "developer",
+      "salary": "20000"
+    }
+  ]
+}
